@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int pilih, jumlah;
+    int total = 0;
+
+    do {
+        cout << "===== MINI KASIR =====" << endl;
+        cout << "1. Soto  - Rp 15000" << endl;
+        cout << "2. Rawon - Rp 20000" << endl;
+        cout << "0. Selesai" << endl;
+        cout << "Pilih menu : ";
+        cin >> pilih;
+
+        if (pilih == 1) {
+            cout << "Jumlah : ";
+            cin >> jumlah;
+            total = total + 15000 * jumlah;
+        } else if (pilih == 2) {
+            cout << "Jumlah : ";
+            cin >> jumlah;
+            total = total + 20000 * jumlah;
+        } else if (pilih != 0) {
+            cout << "Menu tidak ada!" << endl;
+        }
+        cout << endl;
+    } while (pilih != 0);
+
+    cout << "Total bayar : Rp " << total << endl;
+    return 0;
+}
